@@ -2,7 +2,7 @@
 
 Design, layout and post-layout verification of a 1 V two-stage CMOS comparator in Cadence Virtuoso (gpdk090, Spectre, Assura). The work includes DC, transient and AC characterization, temperature corners, an overdrive sweep, DRC/LVS-clean layout, RC parasitic extraction and Monte Carlo mismatch analysis.
 
-Analog CMOS IC Design course project, Nirma University.
+Analog CMOS Integrated Circuits course project, Nirma University.
 
 ## Circuit
 
@@ -67,6 +67,8 @@ The average delay falls from about 4 ns at 2 mV to about 1 ns at 100 mV. At smal
 | −40 | 701.547 | 1.547 | 24.41 | 0.914 | 0.899 | 0.906 | 53.46 |
 | 27 | 700.737 | 0.737 | 24.73 | 1.028 | 1.111 | 1.070 | 51.99 |
 | 125 | 699.616 | −0.384 | 23.95 | 1.148 | 1.470 | 1.309 | 50.16 |
+
+All results use the nominal process section at VDD = 1 V. Supply-voltage and process-corner sweeps were not characterized.
 
 ### AC response
 
